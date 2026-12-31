@@ -1,0 +1,11 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+celery-*.log
+.coverage
+celerybeat-schedule.db
+.idea/
+media/
